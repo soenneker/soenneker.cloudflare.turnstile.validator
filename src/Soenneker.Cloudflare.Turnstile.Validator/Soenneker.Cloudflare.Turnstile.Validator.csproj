@@ -46,9 +46,9 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Cloudflare.Turnstile.Client" Version="11.0.1685" />
+        <PackageReference Include="Soenneker.Cloudflare.Turnstile.Client" Version="11.0.1687" />
         <PackageReference Include="Soenneker.Extensions.Configuration" Version="11.0.921" />
         <PackageReference Include="Soenneker.Extensions.HttpClient" Version="11.0.4235" />
-        <PackageReference Include="Soenneker.Validators.Validator" Version="11.0.757" />
+        <PackageReference Include="Soenneker.Validators.Validator" Version="11.0.758" />
     </ItemGroup>
 </Project>
