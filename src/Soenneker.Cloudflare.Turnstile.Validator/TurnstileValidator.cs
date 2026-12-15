@@ -48,7 +48,8 @@ public sealed class TurnstileValidator : Validators.Validator.Validator, ITurnst
             IdempotencyKey = idempotencyKey
         };
 
-        return await client.SendToTypeWithRetry<TurnstileValidationResponse>(HttpMethod.Post, "https://challenges.cloudflare.com/turnstile/v0/siteverify", request, 2, Logger,
+        return await client.SendToTypeWithRetry(HttpMethod.Post, "https://challenges.cloudflare.com/turnstile/v0/siteverify", request,
+            TurnstileJsonContext.Default.TurnstileValidationRequest, TurnstileJsonContext.Default.TurnstileValidationResponse, 2, Logger,
             TimeSpan.FromSeconds(1), true, cancellationToken).NoSync();
     }
 }
