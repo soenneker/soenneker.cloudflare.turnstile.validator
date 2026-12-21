@@ -5,9 +5,9 @@ using Soenneker.Cloudflare.Turnstile.Validator.Responses;
 
 namespace Soenneker.Cloudflare.Turnstile.Validator;
 
-[JsonSourceGenerationOptions(JsonSerializerDefaults.Web, GenerationMode = JsonSourceGenerationMode.Metadata,
+[JsonSourceGenerationOptions(JsonSerializerDefaults.Web,
     DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull, ReadCommentHandling = JsonCommentHandling.Skip, UseStringEnumConverter = true)]
-[JsonSerializable(typeof(TurnstileValidationRequest))]
+[JsonSerializable(typeof(TurnstileVerificationPayload))]
 [JsonSerializable(typeof(TurnstileValidationResponse))]
 internal partial class TurnstileJsonContext : JsonSerializerContext
 {
